@@ -1,0 +1,15 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated report output
+bao_cao_1806.html
+
+# Virtual environments & IDE folders
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+*.swp
